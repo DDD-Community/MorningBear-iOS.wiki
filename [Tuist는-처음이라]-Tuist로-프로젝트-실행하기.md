@@ -31,6 +31,40 @@ tuist fetch
 tuist generate
 ```
 
+### Edit
+1. SPM으로 추가할 때 다음 두 파일을 건드려주면 된다
+``` swift
+// Dependencies.swift
+
+let dependencies = Dependencies(
+    carthage: [],
+    swiftPackageManager: [
+        .remote(
+            url: "주소 추가",
+            requirement: .upToNextMajor(from: "버전 추가")
+        )
+    ],
+    platforms: [.iOS]
+)
+
+```
+
+``` swift
+// Project + Templates.swift
+private static func makeFrameworkTargets(name: String, platform: Platform) -> [Target] {
+        // MARK: - Add new dependecies in here
+        let sources = Target(name: name,
+                             platform: platform,
+                             product: .framework,
+                             bundleId: "com.dache.\(name)",
+                             deploymentTarget: .iOS(targetVersion: "14.0", devices: .iphone),
+                             infoPlist: .default,
+                             sources: ["Targets/\(name)/Sources/**"],
+                             resources: [],
+                             dependencies: [
+                                .external(name: "여기에 외부 의존성 이름"),
+                             ])
+```
 
 ### 한 줄 요약
 웬만하면 xcworkspace 바로 누르지 말고 `tuist generate`로 엽시다
