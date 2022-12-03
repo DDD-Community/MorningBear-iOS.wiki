@@ -65,6 +65,7 @@ private static func makeFrameworkTargets(name: String, platform: Platform) -> [T
                                 .external(name: "여기에 외부 의존성 이름"),
                              ])
 ```
+2. 할 거 다 했으면 Run으로 돌아가서 나머지 실행
 
 ### 한 줄 요약
 웬만하면 xcworkspace 바로 누르지 말고 `tuist generate`로 엽시다
