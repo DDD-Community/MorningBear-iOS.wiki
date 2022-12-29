@@ -8,4 +8,4 @@ Welcome to the MorningBear-iOS wiki!
 
 ## Convention
 ### Storyboard
-- [스토리보드 작성 컨벤션](https://github.com/DDD-Community/MorningBear-iOS/wiki/Storyboard-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- 스토리보드 작성 컨벤션 - [Storyboard 컨벤션](https://github.com/DDD-Community/MorningBear-iOS/wiki/Storyboard-%EC%BB%A8%EB%B2%A4%EC%85%98)
