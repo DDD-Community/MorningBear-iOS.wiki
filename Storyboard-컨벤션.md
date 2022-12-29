@@ -24,7 +24,7 @@ Storyboard에서 할 수 있는 많은 것들 중에서 code base로 디자인 �
 ## 가능한 기준
 
 ### 위정척사파
-**contraint 설정 외에는 무조건 다 code base**
+**constraint 설정 외에는 무조건 다 코드로**
 ``` Swift
 // Example
 @IBOutlet weak var stateWrapperView: UIView! {
