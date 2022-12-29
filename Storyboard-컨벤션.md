@@ -49,6 +49,7 @@ Storyboard에서 할 수 있는 많은 것들 중에서 code base로 디자인 �
 - 설정이 눈에 바로 보여서 좋음, 코드 재사용하기 좋음
 - outlet 설정하고 하나하나 다 코드 적어주는 게 조금 귀찮음, 뷰 잘못 관리하면 메모리 터질 수도 있음(계속 반복 실행돼서)
 
+<details> <summary>논의된 것들</summary> <div markdown="1">
 ### 온건개화파
 **UI만 storyboard로**
 - 눈에 보이는 UI만 스토리보드로 구현하고 segue같은 화면 전환은 코드베이스로
@@ -61,3 +62,4 @@ Storyboard에서 할 수 있는 많은 것들 중에서 code base로 디자인 �
 - 그냥 다 스토리보드에서 해결함
 - 스토리보드에서 앱 플로우도 가시적으로 확인 가능
 - 코드 보고 파악하는게 불가능함, 몇몇 케이스의 경우 결국 코드베이스로 해야함(cell `prepareForReuse`같은 거)
+</div> </details>
