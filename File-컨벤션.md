@@ -29,16 +29,20 @@
 
 #### 설명
 - 묶일 수 있는 기능의 단위 별로 소스코드를 묶어냅니다.
-    - 📁 Sources - 📁 Home - (HomeViewController, HomeViewModel)
-    - 📁 Resources - 📁 Storyboard <- (Home.storyboard, Onboarding.storyboard) 
-    - 📁 Tests - 📁 HomeTests - (HomeViewControllerTests, HomeViewModelTests)
+```
+📁 Sources - 📁 Home - (HomeViewController, HomeViewModel)
+📁 Resources - 📁 Storyboard - (Home.storyboard, Onboarding.storyboard) 
+📁 Tests - 📁 HomeTests - (HomeViewControllerTests, HomeViewModelTests)
+```
+
 - 한 폴더에 들어있는 소스코드의 역할들이 여러개로 나누어진다면 다시 하위 폴더로 분리합니다.
 ```
-     ex. 📁 Sources - 📁 Home - (HomeViewController, HomeViewModel HomeDataProvider, HomeDataSender)
+ex. 📁 Sources - 📁 Home - (HomeViewController, HomeViewModel HomeDataProvider, HomeDataSender)
 
-      ♻️  📁 Sources - 📁 Home - 📁 View - (HomeViewController, HomeViewModel) 
-                             ㄴ 📁 Data - (HomeDataProvider, HomeDataSender)
+♻️  📁 Sources - 📁 Home - 📁 View - (HomeViewController, HomeViewModel) 
+                       ㄴ 📁 Data - (HomeDataProvider, HomeDataSender)
 ```
+
 ## 모듈 생성
 > 소스코드를 모듈로 분리, 생성하는 데 있어 지켜야 할 규칙입니다
 
