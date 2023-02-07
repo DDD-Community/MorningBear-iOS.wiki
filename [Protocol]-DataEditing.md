@@ -35,8 +35,8 @@ graph LR
     - `DataEditing`은 Type-specific하게 동작합니다
         
         ```swift
-        **public protocol DataEditing** {
-        ****    associatedtype InputType 
+        public protocol DataEditing** {
+            associatedtype InputType 
             associatedtype ReturnType
         		
         		// Can receive 'specific' command
@@ -45,15 +45,15 @@ graph LR
         ```
         
         ```swift
-        **public protocol DataProviding** {
-        		// Can receive 'any' command conforming Queryable
+        public protocol DataProviding {
+            // Can receive 'any' command conforming Queryable
             func fetch<Query: Queryable>(_ model: Query) -> Single<Query.ResultType>
         }
         ```
         
         - generic이 메소드에 적용되는 **`DataProviding`**과 달리 **`DataEditing`**은 protocol에서 generic type이 추론되므로 한 가지의 `InputType`만 사용할 수 밖에 없습니다.
         - 이 경우 Editor의 입출력을 type-specific하게 관리할 수 있다는 장점이 있었으나 모든 데이터가 각각에 해당하는 Editor를 만들어야 하는 번거로움이 있었습니다.
-- **`DataProviding`**의 장점인 확장성과 현 구조의 장점인 타입 안정성(type-safety)을 비교한 결과 **데이터 요청 중복도가 높은 현 프로젝트에는 전자가 더 적합하다고 판단**해 전자의 방식으로 구조를 개편했습니다.
+- `DataProviding`의 장점인 확장성과 현 구조의 장점인 타입 안정성(type-safety)을 비교한 결과 **데이터 요청 중복도가 높은 현 프로젝트에는 전자가 더 적합하다고 판단**해 전자의 방식으로 구조를 개편했습니다.
 
 ### 개선
 
